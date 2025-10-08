@@ -1,0 +1,25 @@
+{
+    "intExample": 5,
+    "strExample": "Hello!",
+    "boolExample": [
+        false,
+        false,
+        false,
+        false
+    ],
+    "idSave": 1482,
+    "IsDesktop": true,
+    "IsLeft": true,
+    "IsAutoAttack": true,
+    "MaxHitPoints": 4,
+    "PercentageMultiShooting": 4,
+    "CooldownLaser": 3,
+    "CooldownShield": 3,
+    "LevelIndex": 51,
+    "LevelNumber": 2,
+    "Gold": 555,
+    "Score": 5604,
+    "MasterVolume": 1.0,
+    "MusicVolume": 0.3919565975666046,
+    "SoundVolume": 0.21217015385627747
+}
